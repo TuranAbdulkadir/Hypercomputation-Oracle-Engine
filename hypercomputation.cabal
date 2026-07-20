@@ -1,0 +1,20 @@
+name:                hypercomputation-oracle
+version:             0.1.0.0
+synopsis:            Hypercomputation Oracle Engine solving the Halting Problem via Transfinite Ordinals
+description:         An engine attempting to approximate an Oracle machine to solve undecidable problems using transfinite ordinal mathematics and lazy infinite evaluation.
+homepage:            https://github.com/TuranAbdulkadir/Hypercomputation-Oracle-Engine
+license:             MIT
+license-file:        LICENSE
+author:              Abdulkadir Turan
+maintainer:          turan@example.com
+category:            Math, Language
+build-type:          Simple
+cabal-version:       >=1.10
+
+executable oracle-engine
+  main-is:             Main.hs
+  other-modules:       Engine.Turing, Engine.Oracle, Math.Transfinite
+  build-depends:       base >=4.14 && <5, mtl, containers, deepseq
+  hs-source-dirs:      src
+  default-language:    Haskell2010
+  ghc-options:         -Wall -O2 -threaded -rtsopts -with-rtsopts=-N
